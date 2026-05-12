@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PGA Championship Pick 3 Preview</title>
+<style>
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  background:
+    linear-gradient(90deg, rgba(3,18,36,.94) 0%, rgba(3,18,36,.68) 42%, rgba(3,18,36,.18) 74%),
+    url('https://images.unsplash.com/photo-1535131749006-b7f58c99034b?auto=format&fit=crop&w=2400&q=80');
+  background-size:cover;
+  background-position:center;
+  min-height:100vh;
+  color:white;
+}
+.wrap{padding:28px;max-width:1500px;margin:0 auto}
+.header{display:flex;gap:26px;align-items:flex-start}
+.logo{border-right:1px solid rgba(255,255,255,.35);padding-right:24px}
+.logo h1{margin:0;font-size:54px}
+.title h2{margin:0;font-size:64px;letter-spacing:.03em}
+.subtitle{margin-top:8px;font-size:24px;color:#dbeafe}
+.live{display:inline-block;background:#b5121b;padding:10px 18px;margin-top:18px;font-size:34px;font-weight:900;border-radius:4px}
+.updated{margin-top:10px;font-size:20px;color:#e5e7eb}
+.grid{display:grid;grid-template-columns:520px 1fr;gap:24px;margin-top:30px}
+.panel{background:rgba(255,255,255,.97);color:#111827;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.panel-title{background:#06182f;color:white;padding:14px 18px;font-size:24px;font-weight:900;text-transform:uppercase;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.panel-title small{font-size:13px;color:#cbd5e1;font-weight:700}
+table{width:100%;border-collapse:collapse}
+th{background:#102844;color:white;padding:12px;text-align:left;font-size:13px;text-transform:uppercase}
+td{padding:13px 12px;border-bottom:1px solid #dbe3ef;font-size:17px;vertical-align:top}
+tr:nth-child(even) td{background:#f8fafc}
+.player{font-weight:900}
+.red{color:#b5121b;font-weight:900}
+.green{color:#1f7a35;font-weight:900}
+.muted{color:#6b7280}
+.leader{background:linear-gradient(135deg,#fff,#eef4ff)}
+.big{font-size:52px;font-weight:950;color:#06182f}
+.reason{margin-top:12px;font-size:22px;color:#374151;line-height:1.45}
+.footer-btn{
+  width:100%;
+  background:#06182f;
+  color:white;
+  padding:15px 18px;
+  font-size:18px;
+  font-weight:900;
+  border:0;
+  text-align:left;
+  cursor:pointer;
+}
+.footer-btn:hover{background:#0b2545}
+.right{display:flex;flex-direction:column;gap:24px}
+.hidden-row{display:none}
+.expanded .hidden-row{display:table-row}
+.badge-up{color:#1f7a35;font-weight:900}
+.badge-down{color:#b5121b;font-weight:900}
+.badge-split{color:#7c3aed;font-weight:900}
+.bottom-note{
+  margin-top:18px;
+  background:rgba(6,24,47,.92);
+  padding:16px 18px;
+  color:#dbeafe;
+  font-size:15px;
+  line-height:1.5;
+}
+@media(max-width:1000px){
+  .grid{grid-template-columns:1fr}
+  .title h2{font-size:40px}
+  .header{flex-direction:column}
+  .logo{border-right:0;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:14px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="header">
+  <div class="logo">
+    <h1>PGA</h1>
+    <div>CHAMPIONSHIP</div>
+    <div>ARONIMINK</div>
+  </div>
+
+  <div class="title">
+    <h2>PGA CHAMPIONSHIP</h2>
+    <div class="subtitle">Aronimink Golf Club | Newtown Square, PA</div>
+    <div class="live">LIVE</div>
+    <div class="updated">Updated 1 minute ago</div>
+  </div>
+</div>
+
+<div class="grid">
+
+<section class="panel" id="tournamentPanel">
+  <div class="panel-title">
+    <span>Tournament Leaderboard</span>
+    <small>Current golf scores</small>
+  </div>
+
+  <table>
+    <thead>
+      <tr><th>Pos</th><th>Player</th><th>Today</th><th>Thru</th><th>Total</th></tr>
+    </thead>
+
+    <tbody>
+      <tr><td>1</td><td class="player">Rory McIlroy</td><td class="red">-4</td><td>15</td><td class="red">-9</td></tr>
+      <tr><td>2</td><td class="player">Xander Schauffele</td><td class="red">-2</td><td>15</td><td class="red">-7</td></tr>
+      <tr><td>T3</td><td class="player">Scottie Scheffler</td><td>E</td><td>14</td><td class="red">-6</td></tr>
+      <tr><td>T3</td><td class="player">Bryson DeChambeau</td><td class="red">-1</td><td>17</td><td class="red">-6</td></tr>
+      <tr><td>5</td><td class="player">Justin Thomas</td><td class="red">-1</td><td>15</td><td class="red">-5</td></tr>
+      <tr><td>T6</td><td class="player">Collin Morikawa</td><td class="red">-2</td><td>F</td><td class="red">-4</td></tr>
+      <tr><td>T6</td><td class="player">Tommy Fleetwood</td><td class="red">-1</td><td>16</td><td class="red">-4</td></tr>
+
+      <tr class="hidden-row"><td>8</td><td class="player">Ludvig Åberg</td><td>E</td><td>F</td><td class="red">-3</td></tr>
+      <tr class="hidden-row"><td>9</td><td class="player">Patrick Cantlay</td><td class="red">-1</td><td>17</td><td class="red">-2</td></tr>
+      <tr class="hidden-row"><td>T10</td><td class="player">Sam Burns</td><td>E</td><td>F</td><td class="red">-1</td></tr>
+    </tbody>
+  </table>
+
+  <button class="footer-btn" onclick="togglePanel('tournamentPanel', this)">FULL TOURNAMENT LEADERBOARD ▶</button>
+</section>
+
+<div class="right">
+
+<section class="panel leader">
+  <div class="panel-title">Projected Pool Leader</div>
+
+  <div style="padding:24px">
+    <div class="big">HANK YOUNG</div>
+
+    <div class="reason">
+      Rory McIlroy currently leads the tournament.<br>
+      Hank Young wins the tie-break over John D because Scottie Scheffler is ahead of Justin Thomas.
+    </div>
+
+    <div style="margin-top:22px;font-size:18px;color:#6b7280">
+      Updated 1 minute ago
+    </div>
+  </div>
+</section>
+
+<section class="panel" id="poolPanel">
+  <div class="panel-title">
+    <span>Live Pool Leaderboard</span>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Pos</th>
+        <th>Move</th>
+        <th>Player</th>
+        <th>Leader Pick</th>
+        <th>Next Best</th>
+        <th>3rd Pick</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td class="badge-up">▲ 2</td>
+        <td class="player">Hank Young</td>
+        <td class="green">Rory McIlroy</td>
+        <td>Xander Schauffele</td>
+        <td>Scottie Scheffler</td>
+      </tr>
+
+      <tr>
+        <td>2</td>
+        <td class="badge-down">▼ 1</td>
+        <td class="player">John D.</td>
+        <td class="green">Rory McIlroy</td>
+        <td>Xander Schauffele</td>
+        <td>Justin Thomas</td>
+      </tr>
+
+      <tr>
+        <td>T3</td>
+        <td>—</td>
+        <td class="player">Roche SES</td>
+        <td class="green">Rory McIlroy</td>
+        <td>Scottie Scheffler</td>
+        <td>Bryson DeChambeau</td>
+      </tr>
+
+      <tr>
+        <td>T3</td>
+        <td>—</td>
+        <td class="player">Barty</td>
+        <td class="green">Rory McIlroy</td>
+        <td>Bryson DeChambeau</td>
+        <td>Scottie Scheffler</td>
+      </tr>
+
+      <tr>
+        <td>5</td>
+        <td class="badge-up">▲ 1</td>
+        <td class="player">Jack Donaghy</td>
+        <td class="green">Rory McIlroy</td>
+        <td>Justin Thomas</td>
+        <td>Tommy Fleetwood</td>
+      </tr>
+
+      <tr>
+        <td>T6</td>
+        <td class="badge-split">SPLIT</td>
+        <td class="player">Josh Kennedy</td>
+        <td class="green">Rory McIlroy</td>
+        <td>Collin Morikawa</td>
+        <td>Ludvig Åberg</td>
+      </tr>
+
+      <tr>
+        <td>T6</td>
+        <td class="badge-split">SPLIT</td>
+        <td class="player">Mike Todd</td>
+        <td class="green">Rory McIlroy</td>
+        <td>Tommy Fleetwood</td>
+        <td>Ludvig Åberg</td>
+      </tr>
+
+      <tr class="hidden-row">
+        <td>8</td>
+        <td>—</td>
+        <td class="player">Sarah K.</td>
+        <td class="green">Rory McIlroy</td>
+        <td>Patrick Cantlay</td>
+        <td>Sam Burns</td>
+      </tr>
+
+      <tr class="hidden-row">
+        <td>OUT</td>
+        <td>—</td>
+        <td class="player">Entries without Rory</td>
+        <td>No leader pick</td>
+        <td>—</td>
+        <td>—</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <button class="footer-btn" onclick="togglePanel('poolPanel', this)">FULL POOL LEADERBOARD ▶</button>
+</section>
+
+</div>
+</div>
+
+<div class="bottom-note">
+  If multiple people have the tournament leader, the remaining golfers decide the tie-break. If all three golfers remain tied, the prize is split. If nobody has the winner, the jackpot rolls to the next major.
+</div>
+
+</div>
+
+<script>
+function togglePanel(panelId, button){
+  const panel = document.getElementById(panelId);
+  panel.classList.toggle('expanded');
+
+  if(panel.classList.contains('expanded')){
+    button.textContent = panelId === 'poolPanel'
+      ? 'COLLAPSE POOL LEADERBOARD ▲'
+      : 'COLLAPSE TOURNAMENT LEADERBOARD ▲';
+  } else {
+    button.textContent = panelId === 'poolPanel'
+      ? 'FULL POOL LEADERBOARD ▶'
+      : 'FULL TOURNAMENT LEADERBOARD ▶';
+  }
+}
+</script>
+
+</body>
+</html>

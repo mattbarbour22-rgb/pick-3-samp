@@ -1,0 +1,1 @@
+Open index.html to preview the cleaned PGA Championship layout.
